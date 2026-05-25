@@ -47,7 +47,7 @@ RUN dnf install -y \
     bzip2-devel \
     libcurl-devel \
     libicu-devel \
-    pcre-devel \
+    pcre2-devel \
     libpng-devel \
     readline-devel \
     zlib-devel \

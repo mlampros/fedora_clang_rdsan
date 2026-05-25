@@ -6,6 +6,7 @@
 
 <br>
 
+- **2026-05-25**: In modern Fedora (Fedora 39+), `pcre-devel` was replaced by `pcre2-devel` (I adjusted it in the `Dockerfile_fedora`)
 - **2025-05-05**: I modified the [Dockerfile_fedora](https://github.com/mlampros/fedora_clang_rdsan/blob/master/Dockerfile_fedora) file (split the commands into multiple groups) to fix an error.
 - **2023-12-02**: I modified the [Dockerfile_fedora_clang](https://github.com/mlampros/fedora_clang_rdsan/blob/master/Dockerfile_fedora_clang) file so that the latest clang version is installed.
 
