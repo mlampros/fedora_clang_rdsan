@@ -54,7 +54,7 @@ jobs:
           echo '----------------------------------------------------'
           sudo swapoff -a
           sudo rm -f /swapfile
-          sudo rm -rf /opt || true
+          sudo rm -rf "$RUNNER_TOOL_CACHE" || true
           sudo apt -y autoremove
           sudo apt -y clean
           docker image prune --filter dangling=true
