@@ -1,6 +1,13 @@
 
 [![](https://img.shields.io/docker/automated/mlampros/fedora_clang_san.svg)](https://hub.docker.com/r/mlampros/fedora_clang_san)
 
+> [!IMPORTANT]
+> **This repository is archived (2026-12-18) and no longer maintained.**
+> [R-hub v2](https://r-hub.github.io/rhub/) now covers its workflow: it checks R packages in the
+> same sanitizer containers (`clang-asan`, `clang-ubsan`, `gcc-asan`) via GitHub Actions.
+> Use `rhub::rhub_setup()` and then `rhub::rhub_check(platforms = c("clang-asan", "clang-ubsan", "gcc-asan"))`.
+> The Docker image `mlampros/fedora_clang_san` will no longer be updated.
+
 
 ## **fedora_clang_rdsan**
 
